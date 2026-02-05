@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Programming Documentation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="scroll-indicator">
+        <div class="scroll-progress" id="scrollProgress"></div>
+    </div>
+
+    <nav id="navbar">
+        <header>
+            <h1>Python Programming Guide</h1>
+        </header>
+        <a class="nav-link" href="#Introduction">Introduction</a>
+        <a class="nav-link" href="#Getting_Started">Getting Started</a>
+        <a class="nav-link" href="#Variables_and_Data_Types">Variables and Data Types</a>
+        <a class="nav-link" href="#Control_Structures">Control Structures</a>
+        <a class="nav-link" href="#Functions_and_Modules">Functions and Modules</a>
+        <a class="nav-link" href="#Object_Oriented_Programming">Object Oriented Programming</a>
+    </nav>
+
+    <main id="main-doc">
+        <section class="main-section" id="Introduction">
+            <header>Introduction</header>
+            <p>Python is a high-level, interpreted programming language known for its simplicity and readability. Created by Guido van Rossum and first released in 1991, Python has become one of the most popular programming languages in the world.</p>
+            <p>Python's design philosophy emphasizes code readability with its notable use of significant whitespace. Its language constructs and object-oriented approach aim to help programmers write clear, logical code for small and large-scale projects.</p>
+            <div class="highlight">
+                <p>Python is widely used in various domains including web development, data science, artificial intelligence, scientific computing, and automation. Its extensive standard library and vibrant ecosystem of third-party packages make it an excellent choice for both beginners and experienced developers.</p>
+            </div>
+            <p>The language supports multiple programming paradigms, including procedural, object-oriented, and functional programming. Python's syntax allows programmers to express concepts in fewer lines of code than might be used in languages such as C++ or Java.</p>
+        </section>
+
+        <section class="main-section" id="Getting_Started">
+            <header>Getting Started</header>
+            <p>To begin programming in Python, you'll need to install Python on your system. Python is available for Windows, macOS, and Linux. You can download it from the official Python website at python.org.</p>
+            <p>Once installed, you can run Python in several ways. The most common approaches include using the interactive interpreter, writing scripts in text files, or using an Integrated Development Environment (IDE).</p>
+            
+            <div class="code-block">
+                <div class="code-header">Python Interactive Shell</div>
+                <pre><code># Start Python interactive shell by typing 'python' in terminal
+>>> print("Hello, World!")
+Hello, World!
+>>> 2 + 3
+5</code></pre>
+            </div>
+
+            <p>Your first Python program traditionally displays "Hello, World!" to demonstrate basic syntax. This simple program introduces you to Python's <code>print()</code> function, which outputs text to the console.</p>
+            
+            <p>Popular Python IDEs and editors include PyCharm, Visual Studio Code, Sublime Text, and Jupyter Notebook. Each offers different features suited to various development needs.</p>
+
+            <ul>
+                <li>IDLE - Python's built-in development environment</li>
+                <li>PyCharm - Professional IDE with advanced debugging features</li>
+                <li>VS Code - Lightweight editor with excellent Python extensions</li>
+                <li>Jupyter Notebook - Interactive environment perfect for data science</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Variables_and_Data_Types">
+            <header>Variables and Data Types</header>
+            <p>Python variables are created when you assign a value to them. Unlike some programming languages, Python doesn't require explicit variable declaration or type specification. The interpreter automatically determines the variable type based on the assigned value.</p>
+            
+            <div class="code-block">
+                <div class="code-header">Variable Assignment Examples</div>
+                <pre><code># Integer
+age = 25
+
+# String
+name = "Alice"
+
+# Float
+temperature = 98.6
+
+# Boolean
+is_student = True</code></pre>
+            </div>
+
+            <p>Python supports several built-in data types, each serving different purposes in programming. Understanding these types is crucial for effective Python programming.</p>
+
+            <p>The basic data types in Python include integers (<code>int</code>), floating-point numbers (<code>float</code>), strings (<code>str</code>), and booleans (<code>bool</code>). Python also provides complex data types like lists, tuples, dictionaries, and sets.</p>
+
+            <ul>
+                <li>Integers: Whole numbers like 42, -17, or 0</li>
+                <li>Floats: Decimal numbers like 3.14, -2.5, or 1.0</li>
+                <li>Strings: Text data enclosed in quotes like "Hello" or 'Python'</li>
+                <li>Booleans: True or False values for logical operations</li>
+                <li>Lists: Ordered collections of items like [1, 2, 3] or ['a', 'b', 'c']</li>
+            </ul>
+
+            <p>You can check a variable's type using the <code>type()</code> function, and convert between types using functions like <code>int()</code>, <code>float()</code>, and <code>str()</code>.</p>
+        </section>
+
+        <section class="main-section" id="Control_Structures">
+            <header>Control Structures</header>
+            <p>Control structures in Python allow you to control the flow of program execution. They enable your programs to make decisions, repeat actions, and respond to different conditions dynamically.</p>
+
+            <p>The primary control structures in Python are conditional statements (if, elif, else) and loops (for and while). These structures form the backbone of program logic and decision-making.</p>
+
+            <div class="code-block">
+                <div class="code-header">Conditional Statements</div>
+                <pre><code>age = 18
+
+if age >= 18:
+    print("You are an adult")
+elif age >= 13:
+    print("You are a teenager")
+else:
+    print("You are a child")</code></pre>
+            </div>
+
+            <p>Python's <code>if</code> statements use indentation to define code blocks, which is a unique feature compared to languages that use braces. This enforces readable code structure and is part of Python's philosophy.</p>
+
+            <div class="code-block">
+                <div class="code-header">Loop Examples</div>
+                <pre><code># For loop
+for i in range(5):
+    print(f"Count: {i}")
+
+# While loop
+count = 0
+while count < 3:
+    print(f"While count: {count}")
+    count += 1</code></pre>
+            </div>
+
+            <p>Loops allow you to repeat code efficiently. The <code>for</code> loop is typically used when you know the number of iterations, while <code>while</code> loops continue until a condition becomes false.</p>
+
+            <ul>
+                <li>Use <code>break</code> to exit a loop early</li>
+                <li>Use <code>continue</code> to skip the current iteration</li>
+                <li>The <code>range()</code> function generates sequences of numbers</li>
+                <li>You can iterate over strings, lists, and other iterable objects</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Functions_and_Modules">
+            <header>Functions and Modules</header>
+            <p>Functions are reusable blocks of code that perform specific tasks. They help organize code, reduce repetition, and make programs more modular and maintainable. In Python, functions are defined using the <code>def</code> keyword.</p>
+
+            <div class="code-block">
+                <div class="code-header">Function Definition and Usage</div>
+                <pre><code>def greet(name, greeting="Hello"):
+    """Return a personalized greeting."""
+    return f"{greeting}, {name}!"
+
+# Function calls
+print(greet("Alice"))
+print(greet("Bob", "Hi"))</code></pre>
+            </div>
+
+            <p>Functions can accept parameters, have default values, and return results. Python also supports advanced features like variable-length arguments using <code>*args</code> and <code>**kwargs</code>.</p>
+
+            <p>Modules are Python files containing functions, classes, and variables that can be imported and used in other programs. Python's extensive standard library provides modules for various tasks, from file handling to web development.</p>
+
+            <div class="code-block">
+                <div class="code-header">Module Import Examples</div>
+                <pre><code>import math
+from datetime import datetime
+import random as rand
+
+# Using imported modules
+print(math.pi)
+print(datetime.now())
+print(rand.randint(1, 10))</code></pre>
+            </div>
+
+            <p>Creating your own modules is as simple as saving Python code in a <code>.py</code> file and importing it. This promotes code reusability and organization across projects.</p>
+
+            <ul>
+                <li>Functions should have descriptive names and docstrings</li>
+                <li>Use <code>import</code> to bring in entire modules</li>
+                <li>Use <code>from module import function</code> for specific imports</li>
+                <li>The <code>if __name__ == "__main__":</code> idiom prevents code execution during import</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Object_Oriented_Programming">
+            <header>Object Oriented Programming</header>
+            <p>Object-Oriented Programming (OOP) is a programming paradigm that organizes code into classes and objects. Python fully supports OOP concepts including encapsulation, inheritance, and polymorphism.</p>
+
+            <p>Classes serve as blueprints for creating objects, which are instances of classes. Objects contain both data (attributes) and functions (methods) that operate on that data.</p>
+
+            <div class="code-block">
+                <div class="code-header">Class Definition Example</div>
+                <pre><code>class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+        self.grades = []
+    
+    def add_grade(self, grade):
+        self.grades.append(grade)
+    
+    def get_average(self):
+        if self.grades:
+            return sum(self.grades) / len(self.grades)
+        return 0
+
+# Creating and using objects
+student = Student("Alice", 20)
+student.add_grade(85)
+student.add_grade(92)
+print(f"Average: {student.get_average()}")</code></pre>
+            </div>
+
+            <p>The <code>__init__</code> method is a special method called a constructor that initializes new objects. The <code>self</code> parameter refers to the instance being created or modified.</p>
+
+            <p>Inheritance allows classes to inherit attributes and methods from parent classes, promoting code reuse and establishing hierarchical relationships between classes.</p>
+
+            <div class="code-block">
+                <div class="code-header">Inheritance Example</div>
+                <pre><code>class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+    
+    def introduce(self):
+        return f"Hi, I'm {self.name}"
+
+class Student(Person):
+    def __init__(self, name, age, student_id):
+        super().__init__(name, age)
+        self.student_id = student_id
+    
+    def study(self):
+        return f"{self.name} is studying"</code></pre>
+            </div>
+
+            <p>Python's OOP features enable you to create complex, well-structured applications. Concepts like encapsulation help protect data integrity, while polymorphism allows objects of different types to be used interchangeably.</p>
+
+            <ul>
+                <li>Classes define the structure and behavior of objects</li>
+                <li>Objects are instances created from class templates</li>
+                <li>Inheritance promotes code reuse through parent-child relationships</li>
+                <li>Encapsulation protects data by controlling access through methods</li>
+                <li>Special methods like <code>__str__</code> and <code>__len__</code> customize object behavior</li>
+            </ul>
+        </section>
+    </main>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                
+                if (targetSection) {
+                    targetSection.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll progress indicator
+        function updateScrollProgress() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrollPercent = (scrollTop / docHeight) * 100;
+            
+            document.getElementById('scrollProgress').style.width = scrollPercent + '%';
+        }
+
+        window.addEventListener('scroll', updateScrollProgress);
+
+        // Highlight active navigation link
+        function highlightActiveSection() {
+            const sections = document.querySelectorAll('.main-section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.offsetHeight;
+                const scrollPosition = window.pageYOffset;
+                
+                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.style.background = '';
+                link.style.color = '';
+                link.style.transform = '';
+                
+                if (link.getAttribute('href').substring(1) === currentSection) {
+                    link.style.background = 'rgba(102, 126, 234, 0.2)';
+                    link.style.color = '#667eea';
+                    link.style.transform = 'translateX(10px)';
+                }
+            });
+        }
+
+        window.addEventListener('scroll', highlightActiveSection);
+        window.addEventListener('load', highlightActiveSection);
+
+        // Add hover effects to code blocks
+        document.querySelectorAll('pre').forEach(codeBlock => {
+            codeBlock.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.02)';
+                this.style.transition = 'transform 0.3s ease';
+            });
+            
+            codeBlock.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+
+        // Add animation to main sections on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Initially hide sections and observe them
+        document.querySelectorAll('.main-section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            sectionObserver.observe(section);
+        });
+    </script>
+</body>
+</html>
